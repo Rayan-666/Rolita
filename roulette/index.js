@@ -194,7 +194,7 @@ client.on("messageCreate", async message => {
   }
 });
 
-client.login(process.env.TOKEN).catch(() => {
+client.login("MTQ5MjIyMTkyNTEwMTkyODQ2OA.GnIOHZ.wK4CC0KwAC6ZA81-2XL8uGoPDkpiOg8DsTFbuU").catch(() => {
   console.log("Invalid Token");
 });
 
